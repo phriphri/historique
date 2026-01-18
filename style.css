@@ -1,0 +1,60 @@
+/* ===== Body et background ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: blue;
+
+    /* Background responsive */
+    background-image: url("IMG_5883.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Mobile : ajuste l'image pour que le haut soit visible */
+@media (max-width: 768px) {
+    body {
+        background-position: top;
+    }
+}
+
+/* ===== Sections transparentes ===== */
+header,
+footer,
+main,
+section {
+    background: transparent !important;
+}
+
+/* ===== Glass-box effect ===== */
+.glass-box {
+    background: rgba(255, 255, 255, 0.15); /* transparence douce */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+
+    color: blue;
+}
+
+/* ===== Sections ===== */
+section {
+    padding: 20px;
+}
+
+/* ===== Titres dans les glass-box ===== */
+.glass-box h4 {
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+.glass-box h4:first-child {
+    margin-top: 0;
+}
